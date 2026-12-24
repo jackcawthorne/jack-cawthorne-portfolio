@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Jack Cawthorne — Engineering Portfolio. Mechanical Engineering, Robotics and Mechatronics.">
+<title>Jack Cawthorne | Engineering Portfolio</title>
+<style>
+:root{--navy:#10243d;--navy2:#173654;--blue:#168bd0;--ink:#14243a;--muted:#536174;--line:#d7dfe7;--pale:#f3f6f9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--ink);background:#fff;line-height:1.5}
+.wrap{width:min(1380px,calc(100% - 8%));margin:auto}
+header{height:62px;background:#10243df5;color:white;border-bottom:1px solid #ffffff30;position:sticky;top:0;z-index:10}
+.nav{height:100%;display:flex;align-items:center;gap:24px}
+.mark{font-size:27px;color:#fff;line-height:1}
+.name{font-size:20px;font-weight:700;white-space:nowrap}
+.navtitle{border-left:2px solid #dce7f1;padding-left:24px;font-size:18px;color:#e4edf5;white-space:nowrap}
+nav{margin-left:auto;display:flex;gap:34px;height:100%;align-items:center}
+nav a{height:100%;display:flex;align-items:center;color:#eaf0f5;text-decoration:none;font-size:15px;border-bottom:4px solid transparent;padding-top:4px}
+nav a:first-child,nav a:hover{border-color:#168bd0}
+.hero{height:336px;position:relative;overflow:hidden;color:white;background:linear-gradient(90deg,#10243d 0%,#10243df5 38%,#10243d85 68%,#10243d35 100%),radial-gradient(circle at 80% 45%,#6c8296,#263c52 42%,#10243d 75%)}
+.hero:before{content:"";position:absolute;inset:0 0 0 42%;opacity:.35;background-image:linear-gradient(#a9c4dc35 1px,transparent 1px),linear-gradient(90deg,#a9c4dc35 1px,transparent 1px);background-size:35px 35px;mask-image:linear-gradient(90deg,transparent,#000 35%)}
+.hero:after{content:"";position:absolute;width:410px;height:410px;right:8%;top:-38px;border:1px solid #b8cfe344;border-radius:50%;box-shadow:0 0 0 26px #b8cfe311,0 0 0 54px #b8cfe311}
+.hero-inner{position:relative;z-index:2;padding-top:43px}
+h1{font-size:clamp(42px,5.1vw,76px);line-height:1.03;letter-spacing:-2.4px;margin:0;font-weight:750}
+.hero-title{font-size:clamp(30px,3.7vw,54px);font-weight:300;line-height:1.1;margin:0 0 10px}
+.disciplines{font-size:20px;color:#c8d7e5;letter-spacing:.2px}
+.blue-line{width:78px;height:4px;background:var(--blue);margin:17px 0}
+.tagline{font-size:18px;margin:0;color:#f1f5f9}
+.gear-art{position:absolute;right:7%;top:22px;width:410px;height:285px;opacity:.85;z-index:1}
+main{padding:22px 0 0}
+h2{font-size:31px;line-height:1.2;margin:0 0 9px;color:#142943;letter-spacing:-.5px}
+.intro{padding:0 0 20px;border-bottom:1px solid #cbd4dd}
+.intro p{font-size:18px;line-height:1.48;margin:0;max-width:1000px}
+.projects{padding:14px 0 26px}
+.section-head{display:flex;align-items:center;justify-content:space-between;gap:20px}
+.section-head a{color:#07569a;text-decoration:none;font-size:16px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:26px;margin-top:8px}
+.card{border:1px solid #cbd4dd;border-radius:9px;overflow:hidden;box-shadow:0 1px 2px #10243d12;background:#fff}
+.card-art{height:160px;display:flex;align-items:center;justify-content:center;overflow:hidden;background:linear-gradient(135deg,#e5e9ed,#b9c5d0)}
+.card-art svg{width:100%;height:100%}
+.card-body{padding:9px 11px 10px}
+.card h3{font-size:19px;margin:0 0 2px;color:#142943}
+.card p{font-size:15px;line-height:1.3;margin:0 0 8px;max-width:360px}
+.card .link{display:inline-block;background:#10243d;color:white;text-decoration:none;padding:6px 14px;border-radius:6px;font-size:14px;font-weight:600}
+.card .link:hover{background:#1d4568}
+.bottom-banner{margin:0 0 25px;border-radius:10px;background:linear-gradient(100deg,#10243d,#173b5b);color:#f5f8fb;padding:13px 25px;display:flex;align-items:center;gap:24px;border:1px solid #2c6084}
+.atom{font-size:34px;border-right:2px solid #8da8bf;padding-right:24px;line-height:1}
+.bottom-banner p{margin:0;font-size:18px}
+.bottom-banner a{margin-left:auto;border:1px solid #eaf1f7;border-radius:7px;padding:7px 17px;color:white;text-decoration:none;font-size:14px;white-space:nowrap}
+.more{padding:54px 0;background:var(--pale)}
+.more-grid{display:grid;grid-template-columns:1fr 1fr;gap:45px}
+.more p{color:var(--muted);font-size:17px;max-width:650px}
+.pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:18px}
+.pills span{border:1px solid #cbd7e2;background:white;border-radius:30px;padding:7px 13px;font-size:14px;color:#344c63}
+footer{background:#0d1d30;color:#c7d4df;padding:22px 0;font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
+@media(max-width:800px){.nav{gap:12px}.navtitle{display:none}nav{gap:15px}nav a{font-size:13px}.hero{height:360px}.gear-art{right:-100px;opacity:.34}.hero-inner{padding-top:60px}.cards{grid-template-columns:1fr}.card-art{height:190px}.more-grid{grid-template-columns:1fr}.bottom-banner{gap:13px;padding:13px}.bottom-banner p{font-size:15px}}
+@media(max-width:520px){header{height:auto;min-height:60px}.nav{padding:10px 0;flex-wrap:wrap}.name{font-size:17px}nav{order:3;width:100%;height:35px;justify-content:space-between;margin:0}nav a{height:35px}.hero{height:390px}.hero-inner{padding-top:65px}.disciplines{font-size:15px}.tagline{font-size:16px}.intro p{font-size:16px}h2{font-size:26px}.section-head{align-items:flex-start}.section-head a{font-size:14px}.bottom-banner{flex-wrap:wrap}.bottom-banner a{margin-left:0}.atom{padding-right:13px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav">
+    <div class="mark" aria-hidden="true">⚙</div>
+    <div class="name">Jack Cawthorne</div>
+    <div class="navtitle">Engineering Portfolio</div>
+    <nav aria-label="Main navigation">
+      <a href="#home">Home</a><a href="#projects">Projects</a><a href="#interests">Technical Interests</a><a href="#about">About</a>
+    </nav>
+  </div>
+</header>
+<section class="hero" id="home">
+  <svg class="gear-art" viewBox="0 0 440 300" fill="none" aria-hidden="true">
+    <g stroke="#dce8f2" stroke-width="2" opacity=".55">
+      <circle cx="215" cy="145" r="95"/><circle cx="215" cy="145" r="67"/><circle cx="215" cy="145" r="22"/>
+      <path d="M215 35v35M215 220v35M105 145h35M290 145h35M137 67l25 25M268 198l25 25M293 67l-25 25M162 198l-25 25"/>
+      <path d="M215 50l12 13-12 13-12-13zM215 214l12 13-12 13-12-13zM120 145l13-12 13 12-13 12zM284 145l13-12 13 12-13 12z"/>
+      <path d="M0 40H440M0 90H440M0 190H440M0 240H440M55 0V300M105 0V300M325 0V300M375 0V300"/>
+    </g>
+    <g stroke="#fff" stroke-width="1.5" opacity=".45"><path d="M330 45l72 72-72 72-72-72z"/><circle cx="330" cy="117" r="48"/><circle cx="330" cy="117" r="15"/></g>
+  </svg>
+  <div class="wrap hero-inner">
+    <h1>Jack Cawthorne</h1>
+    <div class="hero-title">Engineering Portfolio</div>
+    <div class="disciplines">Mechanical Engineering&nbsp; • &nbsp;Robotics&nbsp; • &nbsp;Mechatronics</div>
+    <div class="blue-line"></div>
+    <p class="tagline">Exploring engineering through design, innovation and problem-solving.</p>
+  </div>
+</section>
+<main class="wrap">
+  <section class="intro" id="about">
+    <h2>About My Engineering Interests</h2>
+    <p>I am an aspiring engineer with a particular interest in mechanical engineering, robotics and mechatronics.<br>This portfolio documents my exploration of engineering through independent projects,<br class="desktop-break"> technical investigations and practical design.</p>
+  </section>
+  <section class="projects" id="projects">
+    <div class="section-head"><h2>Featured Projects</h2><a href="#all-projects">View All Projects&nbsp; →</a></div>
+    <div class="cards">
+      <article class="card">
+        <div class="card-art">
+          <svg viewBox="0 0 440 180" role="img" aria-label="Illustration of a mechanical gearbox">
+            <defs><linearGradient id="metal" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f3f5f6"/><stop offset=".45" stop-color="#7f8c98"/><stop offset="1" stop-color="#d5dce1"/></linearGradient></defs>
+            <rect width="440" height="180" fill="#c9d1d8"/><path d="M0 142L440 110V180H0Z" fill="#aeb9c3"/>
+            <g transform="translate(78 27)" stroke="#596775" stroke-width="4"><path d="M38 34h190l22 20v68H30V50z" fill="url(#metal)"/><circle cx="117" cy="79" r="48" fill="#9ba8b3"/><circle cx="117" cy="79" r="30" fill="#596775"/><circle cx="117" cy="79" r="13" fill="#dce2e6"/><path d="M0 79h87M165 79h100" stroke="#707f8c" stroke-width="16"/><path d="M45 25v-12h25v12M205 25v-12h25v12" fill="none"/></g>
+          </svg>
+        </div>
+        <div class="card-body"><h3>Mechanical Design</h3><p>Mechanisms, component design and engineering calculations.</p><a class="link" href="#all-projects">View Project →</a></div>
+      </article>
+      <article class="card">
+        <div class="card-art">
+          <svg viewBox="0 0 440 180" role="img" aria-label="Illustration of a robotic arm">
+            <defs><linearGradient id="arm" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#253849"/><stop offset="1" stop-color="#8796a2"/></linearGradient></defs>
+            <rect width="440" height="180" fill="#d0d1cd"/><path d="M0 145H440V180H0Z" fill="#aaaead"/>
+            <g stroke="#283746" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" fill="url(#arm)"><path d="M120 145h75l-8-20h-60z"/><path d="M156 126l28-67 75-20 19 15-76 30-21 57z"/><path d="M259 42l62 31-8 17-69-30z"/><path d="M318 79l34-9 12 8-30 20z"/></g>
+            <g fill="#e1e6e9" stroke="#263747" stroke-width="5"><circle cx="184" cy="60" r="13"/><circle cx="267" cy="49" r="12"/><circle cx="322" cy="80" r="10"/></g>
+            <path d="M356 76l15-13m-15 13l14 15" stroke="#263747" stroke-width="6" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div class="card-body"><h3>Robotics &amp; Mechatronics</h3><p>Automation, control systems and the integration of mechanical and electronic design.</p><a class="link" href="#all-projects">View Project →</a></div>
+      </article>
+      <article class="card">
+        <div class="card-art">
+          <svg viewBox="0 0 440 180" role="img" aria-label="Illustration of a 3D printed impeller">
+            <rect width="440" height="180" fill="#c9d5df"/><path d="M0 150H440V180H0Z" fill="#aab9c6"/>
+            <g transform="translate(220 91)" fill="#8796a3" stroke="#4d5d6a" stroke-width="3"><path d="M0-8C-25-70-60-68-55-35C-51-12-20 0 0 0Z"/><path d="M8-4C65-40 83-9 55 10C35 23 15 12 0 0Z"/><path d="M7 8C35 69 3 82-15 55C-29 34-15 13 0 0Z"/><path d="M-8 7C-68 42-84 10-55-9C-34-22-13-12 0 0Z"/><path d="M-7-8C-40-65-10-82 9-55C24-34 12-13 0 0Z"/><circle r="25" fill="#aab6c0"/><circle r="9" fill="#dce3e8"/></g>
+            <path d="M0 20H440M0 50H440M0 80H440M0 110H440M0 140H440M40 0V180M80 0V180M120 0V180M320 0V180M360 0V180M400 0V180" stroke="#eef3f6" opacity=".35"/>
+          </svg>
+        </div>
+        <div class="card-body"><h3>CAD &amp; 3D Printing</h3><p>Parametric modelling, prototyping and the design of functional components.</p><a class="link" href="#all-projects">View Project →</a></div>
+      </article>
+    </div>
+    <p class="note" id="all-projects">Project cards are examples of portfolio categories. Replace them with your own completed work and photographs as you build your projects.</p>
+  </section>
+  <section class="bottom-banner"><div class="atom" aria-hidden="true">⚛</div><p>Turning ideas into engineering solutions.</p><a href="#projects">Explore My Work →</a></section>
+</main>
+<section class="more" id="interests">
+  <div class="wrap more-grid">
+    <div><div class="section-kicker">Areas of curiosity</div><h2>Technical Interests</h2><p>Topics I am keen to explore further through reading, practical work and independent investigation.</p></div>
+    <div class="pills"><span>Mechanical systems</span><span>Robotics &amp; automation</span><span>CAD &amp; design</span><span>Control systems</span><span>Engineering materials</span><span>Manufacturing</span><span>Modelling &amp; simulation</span></div>
+  </div>
+</section>
+<footer><div class="wrap foot"><strong>Jack Cawthorne · Engineering Portfolio</strong><span>Mechanical Engineering | Robotics | Mechatronics</span></div></footer>
+</body>
+</html>
